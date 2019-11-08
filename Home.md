@@ -1,7 +1,5 @@
 # Features
 
-## Poll
-
 - [X] List open polls
   - [X] Show infinite progress bar until list of opened polls are returned
 - [X] Create/Edit poll
