@@ -10,3 +10,4 @@
   - [X] Ask for confirmation
 - [X] Vote in poll
 - [X] Show poll partial results as a chart
+- [ ] Generate QR code for direct access to the voting page
